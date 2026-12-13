@@ -68,3 +68,32 @@ th, td { border: 1px solid #cccccc; padding: 8px; text-align: left; }
 
 /* Password field - keep value hidden */
 .form-group input[type="password"] { width: 100%; max-width: 400px; padding: 6px; }
+
+.course-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.course-search {
+    flex: 1;
+    min-width: 0;
+}
+
+.course-search label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.course-search input {
+    width: 100%;
+    padding: 8px;
+}
+
+@media (max-width: 500px) {
+    .course-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
